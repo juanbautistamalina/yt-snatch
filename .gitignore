@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Downloads folder
+downloads/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# FFmpeg binaries
+ffmpeg/
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
